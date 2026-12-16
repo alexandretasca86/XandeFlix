@@ -1,0 +1,17 @@
+# Caddyfile — proxy reverso com HTTPS automático (Let's Encrypt) para os apps de casa.
+# A VPS alcança o PC de casa pela Tailscale.
+# Portável: funciona em qualquer VPS Ubuntu (Oracle, Hetzner, DigitalOcean, ...).
+#
+# Uso: copie para "Caddyfile" (fora do git) e troque:
+#   - os domínios pelos seus;
+#   - 100.x.y.z pelo IP Tailscale do PC (ou pelo nome MagicDNS da máquina).
+
+# XandeFlix -> Jellyfin (vídeo)
+filmes.exemplo.com {
+	reverse_proxy 100.x.y.z:8096
+}
+
+# xandesound -> Navidrome (música, API Subsonic)
+musicas.exemplo.com {
+	reverse_proxy 100.x.y.z:4533
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Tema usado pela janela da Activity antes do Compose carregar
+        (declarado no AndroidManifest). As cores reais da UI são definidas
+        no JellyStreamTheme (Compose / Material3).
+    -->
+    <style name="Theme.JellyStream" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>

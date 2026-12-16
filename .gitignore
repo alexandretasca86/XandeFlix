@@ -1,0 +1,28 @@
+# Android / Gradle
+*.iml
+.gradle/
+build/
+.kotlin/
+/captures
+.externalNativeBuild
+.cxx
+
+# Config local / segredos (não versionar)
+local.properties
+/.idea
+
+# Assinatura release (NUNCA versionar keystore nem senhas)
+keystore.properties
+*.jks
+*.keystore
+
+# Artefatos / logs
+*.apk
+/build-output.log
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Config real do deploy (domínios/IPs) — versionado só o modelo Caddyfile.example
+deploy/Caddyfile
