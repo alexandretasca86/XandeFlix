@@ -5,11 +5,11 @@
 -keepclasseswithmembers class kotlinx.serialization.json.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
--keep,includedescriptorclasses class com.processoagil.jellystream.**$$serializer { *; }
--keepclassmembers class com.processoagil.jellystream.** {
+-keep,includedescriptorclasses class com.xandeflix.app.**$$serializer { *; }
+-keepclassmembers class com.xandeflix.app.** {
     *** Companion;
 }
--keepclasseswithmembers class com.processoagil.jellystream.** {
+-keepclasseswithmembers class com.xandeflix.app.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 

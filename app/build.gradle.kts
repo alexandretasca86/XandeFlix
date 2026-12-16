@@ -24,11 +24,11 @@ val localProps = Properties().apply {
 }
 
 android {
-    namespace = "com.processoagil.jellystream"
+    namespace = "com.xandeflix.app"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.processoagil.jellystream"
+        applicationId = "com.xandeflix.app"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
